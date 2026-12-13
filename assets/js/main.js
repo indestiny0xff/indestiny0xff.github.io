@@ -19,7 +19,7 @@
   var themeMeta = document.querySelector('meta[name="theme-color"]');
   function syncTheme() {
     var dark = root.getAttribute('data-theme') !== 'light';
-    if (themeMeta) themeMeta.setAttribute('content', dark ? '#03050a' : '#f5f0e8');
+    if (themeMeta) themeMeta.setAttribute('content', dark ? '#03050a' : '#ffffff');
     if (themeBtn) themeBtn.setAttribute('aria-pressed', String(!dark));
   }
   if (themeBtn) {

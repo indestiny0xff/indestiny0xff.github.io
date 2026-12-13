@@ -1,6 +1,6 @@
 /* ============================================================
    othmaneb — portfolio & blog
-   Design system: dark (black/purple) + light (cream)
+   Design system: dark (black/purple) + light (plain white)
    Typography & shape language inspired by hacktron.ai:
    Geist Mono everywhere, Michroma display, square corners,
    hairline borders, uppercase tracked micro-labels.
@@ -45,18 +45,18 @@ html[data-theme="dark"] {
   color-scheme: dark;
 }
 
-/* ---------- Light theme — cream ---------- */
+/* ---------- Light theme — plain white ---------- */
 html[data-theme="light"] {
-  --bg: #f5f0e8;
-  --bg-2: #efe9dd;
-  --surf: #fbf8f1;
-  --surf-2: #f3edE2;
-  --surf-3: #ece4d6;
-  --border: #ddd3c2;
-  --border-hi: #c9bca6;
-  --text: #221c14;
-  --dim: #56493e;
-  --muted: #6c5f4d;
+  --bg: #ffffff;
+  --bg-2: #f7f7f8;
+  --surf: #ffffff;
+  --surf-2: #f4f4f5;
+  --surf-3: #ebebed;
+  --border: #e4e4e7;
+  --border-hi: #c8c8ce;
+  --text: #18181b;
+  --dim: #3f3f46;
+  --muted: #63636b;
   --accent: #6d28d9;
   --accent-2: #7c3aed;
   --accent-3: #5b21b6;
@@ -67,11 +67,11 @@ html[data-theme="light"] {
   --amber: #b45309;
   --red: #b91c1c;
   --glow: 0 0 40px rgba(109, 40, 217, .10);
-  --shadow: 0 16px 36px rgba(90, 70, 40, .14);
-  --nav-bg: rgba(245, 240, 232, .85);
+  --shadow: 0 16px 36px rgba(0, 0, 0, .10);
+  --nav-bg: rgba(255, 255, 255, .88);
   --hero-grad: radial-gradient(ellipse 60% 45% at 50% -8%, rgba(109, 40, 217, .10), transparent 70%);
   --card-grad: linear-gradient(160deg, rgba(109, 40, 217, .05), transparent 45%);
-  --code-bg: #16110b;
+  --code-bg: #0f0f12;
   color-scheme: light;
 }
 
@@ -493,7 +493,7 @@ section.block, .hero, .post-wrap { overflow-x: clip; }
   overflow: hidden;
   font-family: var(--mono); font-size: 13px; line-height: 1.75;
 }
-html[data-theme="light"] .term { border-color: #3a3128; }
+html[data-theme="light"] .term { border-color: #27272a; }
 @media (max-width: 640px) { .term { font-size: 12px; } .term-body { padding: 16px 16px 18px; } }
 .term-bar {
   display: flex; align-items: center; gap: 7px;
@@ -895,7 +895,7 @@ body, .nav, .surfaced { transition: background-color .4s ease, color .4s ease; }
   padding: 18px 20px; overflow-x: auto;
   margin: 0 0 18px;
 }
-html[data-theme="light"] .post-content pre { border-color: #3a3128; }
+html[data-theme="light"] .post-content pre { border-color: #27272a; }
 .post-content pre code {
   background: none; color: #c7d4e8; padding: 0; font-size: 13px; line-height: 1.7;
 }

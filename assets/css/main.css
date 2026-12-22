@@ -1,6 +1,6 @@
 /* ============================================================
    othmaneb — portfolio & blog
-   Design system: dark (black/purple) + light (plain white)
+   Design system: dark (black/red) + light (plain white)
    Typography & shape language inspired by hacktron.ai:
    Geist Mono everywhere, Michroma display, square corners,
    hairline borders, uppercase tracked micro-labels.
@@ -15,7 +15,7 @@
   --radius-sm: 0px;
 }
 
-/* ---------- Dark theme (default) — black / purple ---------- */
+/* ---------- Dark theme (default) — black / red ---------- */
 html[data-theme="dark"] {
   --bg: #03050a;
   --bg-2: #060a14;
@@ -27,20 +27,20 @@ html[data-theme="dark"] {
   --text: #e4ecf8;
   --dim: #8fa1b9;
   --muted: #7587a1;
-  --accent: #7c3aed;
-  --accent-2: #a855f7;
-  --accent-3: #c4b5fd;
-  --accent-soft: rgba(124, 58, 237, .13);
-  --accent-line: rgba(168, 85, 247, .35);
+  --accent: #dc2626;
+  --accent-2: #ef4444;
+  --accent-3: #fca5a5;
+  --accent-soft: rgba(220, 38, 38, .13);
+  --accent-line: rgba(239, 68, 68, .35);
   --green: #10b981;
   --cyan: #06b6d4;
   --amber: #f59e0b;
-  --red: #ef4444;
-  --glow: 0 0 44px rgba(124, 58, 237, .28);
+  --red: #f97316;
+  --glow: 0 0 44px rgba(220, 38, 38, .28);
   --shadow: 0 18px 44px rgba(0, 0, 0, .55);
   --nav-bg: rgba(3, 5, 10, .82);
-  --hero-grad: radial-gradient(ellipse 60% 45% at 50% -8%, rgba(124, 58, 237, .22), transparent 70%);
-  --card-grad: linear-gradient(160deg, rgba(124, 58, 237, .09), transparent 45%);
+  --hero-grad: radial-gradient(ellipse 60% 45% at 50% -8%, rgba(220, 38, 38, .22), transparent 70%);
+  --card-grad: linear-gradient(160deg, rgba(220, 38, 38, .09), transparent 45%);
   --code-bg: #060a14;
   color-scheme: dark;
 }
@@ -57,20 +57,20 @@ html[data-theme="light"] {
   --text: #18181b;
   --dim: #3f3f46;
   --muted: #63636b;
-  --accent: #6d28d9;
-  --accent-2: #7c3aed;
-  --accent-3: #5b21b6;
-  --accent-soft: rgba(109, 40, 217, .08);
-  --accent-line: rgba(109, 40, 217, .30);
+  --accent: #b91c1c;
+  --accent-2: #dc2626;
+  --accent-3: #991b1b;
+  --accent-soft: rgba(185, 28, 28, .08);
+  --accent-line: rgba(185, 28, 28, .30);
   --green: #0f766e;
   --cyan: #0e7490;
   --amber: #b45309;
-  --red: #b91c1c;
-  --glow: 0 0 40px rgba(109, 40, 217, .10);
+  --red: #c2410c;
+  --glow: 0 0 40px rgba(185, 28, 28, .10);
   --shadow: 0 16px 36px rgba(0, 0, 0, .10);
   --nav-bg: rgba(255, 255, 255, .88);
-  --hero-grad: radial-gradient(ellipse 60% 45% at 50% -8%, rgba(109, 40, 217, .10), transparent 70%);
-  --card-grad: linear-gradient(160deg, rgba(109, 40, 217, .05), transparent 45%);
+  --hero-grad: radial-gradient(ellipse 60% 45% at 50% -8%, rgba(185, 28, 28, .10), transparent 70%);
+  --card-grad: linear-gradient(160deg, rgba(185, 28, 28, .05), transparent 45%);
   --code-bg: #0f0f12;
   color-scheme: light;
 }
@@ -507,14 +507,14 @@ html[data-theme="light"] .term { border-color: #27272a; }
 .term-bar span { margin-left: 8px; color: #7587a1; font-size: 11.5px; }
 .term-body { padding: 18px 20px 22px; min-height: 285px; color: #c7d4e8; }
 .term-body .ln { display: block; white-space: pre-wrap; word-break: break-word; }
-.t-prompt { color: #a855f7; font-weight: 600; }
+.t-prompt { color: #ef4444; font-weight: 600; }
 .t-cmd { color: #e4ecf8; }
 .t-ok { color: #10b981; }
 .t-info { color: #06b6d4; }
 .t-warn { color: #f59e0b; }
 .t-dim { color: #7587a1; }
 .t-caret {
-  display: inline-block; width: 8px; height: 15px; background: #a855f7;
+  display: inline-block; width: 8px; height: 15px; background: #ef4444;
   vertical-align: -2px; animation: blink 1s steps(1) infinite;
 }
 @keyframes blink { 50% { opacity: 0; } }
@@ -629,6 +629,7 @@ h2.sec-title {
   .proj:first-child h3 { font-size: 17px; }
   .proj:first-child p.clamp { display: block; overflow: visible; }
   .proj:first-child .proj-more { display: none; }
+  .proj:last-child:nth-child(even) { grid-column: 1 / -1; }
 }
 .proj .head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 14px; }
 .proj h3 { font-size: 15px; font-weight: 700; letter-spacing: 0; line-height: 1.5; }
@@ -909,10 +910,10 @@ html[data-theme="light"] .post-content pre { border-color: #27272a; }
 
 /* hljs on dark code block, both themes */
 .hljs { background: transparent !important; color: #c7d4e8; }
-.hljs-keyword, .hljs-selector-tag, .hljs-literal { color: #a855f7; }
+.hljs-keyword, .hljs-selector-tag, .hljs-literal { color: #f87171; }
 .hljs-string, .hljs-attr { color: #fcd34d; }
 .hljs-number { color: #67e8f9; }
 .hljs-comment { color: #7587a1; font-style: italic; }
 .hljs-title, .hljs-name { color: #6ee7b7; }
 .hljs-built_in, .hljs-type { color: #06b6d4; }
-.hljs-variable, .hljs-template-variable { color: #f87171; }
+.hljs-variable, .hljs-template-variable { color: #fdba74; }

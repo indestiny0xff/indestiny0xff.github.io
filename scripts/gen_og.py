@@ -1,8 +1,8 @@
 """Generate assets/og.png, the 1200x630 social share image.
 
 Brand: dark background with a faint grid, terminal-style title
-(othmaneb@sec:~$), dim subtitle, purple corner targeting brackets, and
-the butterfly from the favicon on the right. Run from the repo root:
+(othmaneb@sec:~$), dim subtitle, red corner targeting brackets, and
+the red spider lily from the favicon on the right. Run from the repo root:
 
     python scripts/gen_og.py
 """
@@ -10,16 +10,16 @@ the butterfly from the favicon on the right. Run from the repo root:
 from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 W, H = 1200, 630
-BG_TOP = (0x0B, 0x07, 0x1C)
+BG_TOP = (0x14, 0x06, 0x09)
 BG_BOT = (0x03, 0x05, 0x0A)
 GRID = (0x18, 0x24, 0x3A)
 TEXT = (0xE4, 0xEC, 0xF8)
 DIM = (0x84, 0x97, 0xB0)
-ACCENT = (0xA8, 0x55, 0xF7)
-ACCENT_DK = (0x7C, 0x3A, 0xED)
-GLOW_IN = (0xC0, 0x84, 0xFC, 255)
+ACCENT = (0xEF, 0x44, 0x44)
+ACCENT_DK = (0xDC, 0x26, 0x26)
+GLOW_IN = (0xFC, 0xA5, 0xA5, 255)
 CYAN = (0x67, 0xE8, 0xF9, 255)
-BODY = (0xC4, 0xB5, 0xFD, 255)
+BODY = (0xFC, 0xA5, 0xA5, 255)
 
 FONTS = r"C:\Windows\Fonts"
 title_f = ImageFont.truetype(FONTS + r"\consolab.ttf", 84)
@@ -42,7 +42,7 @@ img = Image.blend(img, img.point(lambda p: p), 0)  # no-op, keep pipeline simple
 overlay = Image.new("L", (W, H), 0)
 img = img.convert("RGB")
 
-# purple glow behind the butterfly
+# crimson glow behind the lily
 glow = Image.new("RGB", (W, H), (0, 0, 0))
 gd = ImageDraw.Draw(glow)
 gd.ellipse([850, 40, 1190, 390], fill=(0x38, 0x0B, 0x1C))

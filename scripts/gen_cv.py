@@ -20,10 +20,10 @@ _FONT_CANDIDATES = [
 ]
 FONTS = next(f for f in _FONT_CANDIDATES if all(os.path.exists(p) for p in f.values()))
 
-ACCENT = (109, 40, 217)      # purple, matches the site
+ACCENT = (185, 28, 28)       # red, matches the site
 TEXT = (26, 26, 30)
 MUTED = (95, 95, 105)
-RULE = (215, 210, 225)
+RULE = (222, 214, 214)
 
 M = 14                       # page margin (mm)
 W = 210 - 2 * M              # usable width
@@ -199,6 +199,12 @@ def build_en():
            "65-pattern IOC extraction engine, binary analysis (hex, disassembly, decompilation, DIE), an "
            "AST-based query language, pHash/MinHash clustering, automated feeds (OpenPhish, URLhaus, "
            "ThreatFox) and one-click STIX 2.1 reports.")
+    p.proj("VulnDetection.",
+           "([github.com/indestiny0xff/VulnDetection](https://github.com/indestiny0xff/VulnDetection)) "
+           "LLM-assisted detection engineering where the output is tested instead of trusted: from a CVE, "
+           "it generates Sigma, Suricata and Falco rules, KQL/SPL/Elastic hunting queries and a safe "
+           "discovery check, then starts the vulnerable product in a Docker lab, runs a PoC and replays "
+           "the rules on the captured logs and traffic. Desktop app, web app and CLI.")
     p.proj("EZ Tools on Linux.",
            "([github.com/indestiny0xff/Eztoollinux](https://github.com/indestiny0xff/Eztoollinux)) "
            "Runs Eric Zimmerman's 17 Windows forensic tools natively on Linux (host install or Docker), "
@@ -302,6 +308,13 @@ def build_fr():
            "modules de collecte concurrents (DNS, WHOIS, chaînes HTTP, Certificate Transparency, BGP/ASN, "
            "GeoIP), moteur d'extraction d'IOC à 65 patterns, labo d'analyse binaire, langage de requête "
            "basé AST, clustering pHash/MinHash, feeds automatisés et rapports STIX 2.1 en un clic.")
+    p.proj("VulnDetection.",
+           "([github.com/indestiny0xff/VulnDetection](https://github.com/indestiny0xff/VulnDetection)) "
+           "Detection engineering assisté par LLM, où la sortie est testée plutôt que crue sur parole : à "
+           "partir d'une CVE, génération de règles Sigma, Suricata et Falco, de requêtes de hunting "
+           "KQL/SPL/Elastic et d'un script de découverte non intrusif, puis lancement du produit vulnérable "
+           "dans un lab Docker, exécution d'un PoC et rejeu des règles sur les journaux et le trafic "
+           "capturés. Application de bureau, application web et CLI.")
     p.proj("EZ Tools on Linux.",
            "([github.com/indestiny0xff/Eztoollinux](https://github.com/indestiny0xff/Eztoollinux)) "
            "Les 17 outils forensiques Windows d'Eric Zimmerman nativement sous Linux (hôte ou Docker), avec "

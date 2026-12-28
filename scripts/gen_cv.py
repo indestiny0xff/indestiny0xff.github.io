@@ -202,14 +202,17 @@ def build_en():
     p.proj("VulnDetection.",
            "([github.com/indestiny0xff/VulnDetection](https://github.com/indestiny0xff/VulnDetection)) "
            "LLM-assisted detection engineering where the output is tested instead of trusted: from a CVE, "
-           "it generates Sigma, Suricata and Falco rules, KQL/SPL/Elastic hunting queries and a safe "
-           "discovery check, then starts the vulnerable product in a Docker lab, runs a PoC and replays "
-           "the rules on the captured logs and traffic. Desktop app, web app and CLI.")
+           "it generates Sigma, Suricata and Falco rules, hunting queries and a safe discovery check, then "
+           "runs a PoC against the vulnerable product in a Docker lab and replays the rules on the capture.")
+    p.proj("Pawlice.",
+           "([github.com/indestiny0xff/pawlice](https://github.com/indestiny0xff/pawlice)) "
+           "Behavioural threat detection for home computers, in Go for Windows, Linux and macOS: about 140 "
+           "scored detections mapped to MITRE ATT&CK (fake CAPTCHA pastes, persistence, credential theft, "
+           "ransomware), explained in plain words by a desktop cat. Single file, fully local.")
     p.proj("EZ Tools on Linux.",
            "([github.com/indestiny0xff/Eztoollinux](https://github.com/indestiny0xff/Eztoollinux)) "
-           "Runs Eric Zimmerman's 17 Windows forensic tools natively on Linux (host install or Docker), "
-           "with allez, an orchestrator that locates every artifact on a mounted drive, parses it and loads "
-           "the results into one SQLite database, plus a web UI with searchable tables and a SQL console.")
+           "Runs Eric Zimmerman's 17 Windows forensic tools natively on Linux (host or Docker), with an "
+           "orchestrator that parses every artifact of a mounted drive into one SQLite database and a web UI.")
     p.proj("CLICKFIX Analytics Platform (SEKOIA).",
            "Automates ClickFix infection-chain analysis from a single URL: static and dynamic analysis, "
            "VM execution, malware identification, and LLM reasoning with MCP integrations.")
@@ -311,15 +314,17 @@ def build_fr():
     p.proj("VulnDetection.",
            "([github.com/indestiny0xff/VulnDetection](https://github.com/indestiny0xff/VulnDetection)) "
            "Detection engineering assisté par LLM, où la sortie est testée plutôt que crue sur parole : à "
-           "partir d'une CVE, génération de règles Sigma, Suricata et Falco, de requêtes de hunting "
-           "KQL/SPL/Elastic et d'un script de découverte non intrusif, puis lancement du produit vulnérable "
-           "dans un lab Docker, exécution d'un PoC et rejeu des règles sur les journaux et le trafic "
-           "capturés. Application de bureau, application web et CLI.")
+           "partir d'une CVE, génération de règles Sigma, Suricata et Falco et de requêtes de hunting, puis "
+           "exécution d'un PoC sur le produit vulnérable dans un lab Docker et rejeu des règles sur la capture.")
+    p.proj("Pawlice.",
+           "([github.com/indestiny0xff/pawlice](https://github.com/indestiny0xff/pawlice)) "
+           "Détection comportementale des menaces pour ordinateurs personnels, en Go, pour Windows, Linux "
+           "et macOS : environ 140 détections notées et rattachées à MITRE ATT&CK (faux CAPTCHA, persistance, "
+           "vol d'identifiants, ransomware), expliquées simplement par un chat de bureau. Fichier unique, local.")
     p.proj("EZ Tools on Linux.",
            "([github.com/indestiny0xff/Eztoollinux](https://github.com/indestiny0xff/Eztoollinux)) "
-           "Les 17 outils forensiques Windows d'Eric Zimmerman nativement sous Linux (hôte ou Docker), avec "
-           "un orchestrateur parsant chaque artefact d'un disque monté vers une base SQLite unique et une "
-           "interface web avec console SQL.")
+           "Les 17 outils forensiques Windows d'Eric Zimmerman nativement sous Linux, avec un orchestrateur "
+           "parsant chaque artefact d'un disque monté vers une base SQLite et une interface web.")
     p.proj("CLICKFIX Analytics Platform (SEKOIA).",
            "Automatise l'analyse des chaînes d'infection ClickFix à partir d'une URL : analyses statique "
            "et dynamique, exécution en VM, identification du malware, raisonnement LLM avec intégrations MCP.")
